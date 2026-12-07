@@ -139,7 +139,7 @@ export default function ProjectModal({ project, onClose, onSwitch }: { project: 
            <motion.div variants={block} className="mt-6 flex flex-wrap gap-3">
               <LinkButton href={project.github} label="GitHub" primary missing="GitHub link: add yours" />
               {project.demo && (
-              <LinkButton href={project.demo} label="Live demo" />
+          <LinkButton href={project.demo} label="Live demo" missing="Live demo not available yet" />
            )}
   </motion.div>
 

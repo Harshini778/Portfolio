@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import type { Project } from '../data/portfolio';
 import { EASE, Tilt } from './fx';
 import { ProjectArt } from './Poster';
-import { isLink } from './links';
 
 export default function ProjectCard({
   project,
